@@ -1,0 +1,24 @@
+{"method": "teal", "budget": 10, "seed": 4, "data": "/root/data", "out": "results", "rounds": 10, "epochs": 10, "lr": 0.0001, "bs": 4, "k_local": 20, "keep_global": 0.5, "edald_local_cand": 10000, "edald_local_budget": 50, "mc_steps": 5, "mc_p": 0.2, "full_epochs": 50, "no_early_stop": true, "tag": "_noes"}
+N_train=367 N_val=101 N_test=233
+head params 1790091 resampling params 475136
+  TEAL stage1: |M|=7340 |C|=367
+round 0: labels=367 (1.00/img) new=367 ep=10 tr_acc=0.992 val=39.12 test=38.49 acq=6.7s train=6.0s multi_tok=0.000
+  TEAL stage1: |M|=7340 |C|=3670
+round 1: labels=734 (2.00/img) new=367 ep=10 tr_acc=0.974 val=45.04 test=43.51 acq=9.1s train=6.8s multi_tok=0.110
+  TEAL stage1: |M|=7340 |C|=3670
+round 2: labels=1101 (3.00/img) new=367 ep=10 tr_acc=0.978 val=43.34 test=45.76 acq=6.6s train=7.9s multi_tok=0.140
+  TEAL stage1: |M|=7340 |C|=3670
+round 3: labels=1468 (4.00/img) new=367 ep=10 tr_acc=0.979 val=49.31 test=49.88 acq=14.3s train=7.3s multi_tok=0.159
+  TEAL stage1: |M|=7340 |C|=3670
+round 4: labels=1835 (5.00/img) new=367 ep=10 tr_acc=0.986 val=52.38 test=50.67 acq=14.9s train=7.2s multi_tok=0.163
+  TEAL stage1: |M|=7340 |C|=3670
+round 5: labels=2202 (6.00/img) new=367 ep=10 tr_acc=0.983 val=50.77 test=51.26 acq=13.9s train=5.8s multi_tok=0.166
+  TEAL stage1: |M|=7340 |C|=3670
+round 6: labels=2569 (7.00/img) new=367 ep=10 tr_acc=0.977 val=53.78 test=51.45 acq=10.1s train=6.8s multi_tok=0.168
+  TEAL stage1: |M|=7340 |C|=3670
+round 7: labels=2936 (8.00/img) new=367 ep=10 tr_acc=0.994 val=53.68 test=53.72 acq=10.2s train=6.9s multi_tok=0.169
+  TEAL stage1: |M|=7340 |C|=3670
+round 8: labels=3303 (9.00/img) new=367 ep=10 tr_acc=0.981 val=54.50 test=53.42 acq=10.0s train=7.0s multi_tok=0.174
+  TEAL stage1: |M|=7340 |C|=3670
+round 9: labels=3670 (10.00/img) new=367 ep=10 tr_acc=0.989 val=55.66 test=52.34 acq=10.1s train=7.0s multi_tok=0.177
+FINAL teal_b10_s4_noes: val 55.66 test 52.34 wall 174s

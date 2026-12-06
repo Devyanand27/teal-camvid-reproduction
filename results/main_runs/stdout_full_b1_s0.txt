@@ -1,0 +1,13 @@
+{"method": "full", "budget": 1, "seed": 0, "data": "/root/data", "out": "results", "rounds": 10, "epochs": 10, "lr": 0.0001, "bs": 4, "k_local": 20, "keep_global": 0.5, "edald_local_cand": 10000, "edald_local_budget": 50, "mc_steps": 5, "mc_p": 0.2, "full_epochs": 50, "no_early_stop": false, "tag": ""}
+N_train=367 N_val=101 N_test=233
+head params 1790091 resampling params 475136
+full epoch 5: val mIoU 51.68 test mIoU 49.37
+full epoch 10: val mIoU 60.67 test mIoU 55.24
+full epoch 15: val mIoU 62.35 test mIoU 56.40
+full epoch 20: val mIoU 65.01 test mIoU 58.65
+full epoch 25: val mIoU 65.70 test mIoU 59.48
+full epoch 30: val mIoU 66.51 test mIoU 59.48
+full epoch 35: val mIoU 67.23 test mIoU 59.49
+full epoch 40: val mIoU 66.90 test mIoU 60.43
+full epoch 45: val mIoU 67.37 test mIoU 60.46
+full epoch 50: val mIoU 67.44 test mIoU 60.55

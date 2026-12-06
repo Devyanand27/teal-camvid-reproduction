@@ -1,0 +1,11 @@
+Lazy-greedy MaxHerding vs naive greedy: equivalence test (code/test_herd.py)
+Run on the L40S GPU VM on 2026-12-05, before the main sweep. Output copied verbatim from the session log;
+not re-run for this repository (requires CUDA).
+
+256 20 identical lazy 0.09s naive 0.06s
+3000 1500 identical lazy 0.32s naive 0.26s
+5000 2500 identical lazy 0.52s naive 1.92s
+
+Columns: pool size, selection size, whether the selected index sequences are identical, timings.
+The 5000/2500 case also includes 300 "previously labelled" points as initial coverage (the eDALD setting).
+All production runs used the lazy version (code/al.py, function maxherd).

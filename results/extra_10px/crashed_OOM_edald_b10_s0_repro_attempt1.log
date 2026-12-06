@@ -1,0 +1,3 @@
+{"method": "edald", "budget": 10, "seed": 0, "data": "/root/data", "out": "results_extra", "rounds": 10, "epochs": 10, "lr": 0.0001, "bs": 4, "k_local": 20, "keep_global": 0.5, "edald_local_cand": 10000, "edald_local_budget": 50, "mc_steps": 5, "mc_p": 0.2, "full_epochs": 50, "no_early_stop": false, "tag": "_repro", "save_queries": true}
+N_train=367 N_val=101 N_test=233
+head params 1790091 resampling params 475136

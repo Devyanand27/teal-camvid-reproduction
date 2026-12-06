@@ -1,0 +1,2 @@
+val: gap +1.96 | leave-one-seed-out range [+1.51, +2.18] | median-based gap +1.68 | H0 gap=1.95 (paper): p=0.984 | H0 gap=1.0: p=0.195 | TEAL wins? per-method seed ranks: TEAL>best-baseline in 81% of cross-seed pairs
+test: gap +0.75 | leave-one-seed-out range [+0.56, +1.00] | median-based gap +0.67 | H0 gap=1.95 (paper): p=0.026 | H0 gap=1.0: p=0.622 | TEAL wins? per-method seed ranks: TEAL>best-baseline in 70% of cross-seed pairs

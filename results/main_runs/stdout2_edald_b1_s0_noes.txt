@@ -1,0 +1,24 @@
+{"method": "edald", "budget": 1, "seed": 0, "data": "/root/data", "out": "results", "rounds": 10, "epochs": 10, "lr": 0.0001, "bs": 4, "k_local": 20, "keep_global": 0.5, "edald_local_cand": 10000, "edald_local_budget": 50, "mc_steps": 5, "mc_p": 0.2, "full_epochs": 50, "no_early_stop": true, "tag": "_noes"}
+N_train=367 N_val=101 N_test=233
+head params 1790091 resampling params 475136
+  eDALD stage1: |M|=18350 |C|=37 prev=0
+round 0: labels=37 (0.10/img) new=37 ep=10 tr_acc=0.973 val=23.11 test=23.53 acq=172.2s train=3.7s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=37
+round 1: labels=74 (0.20/img) new=37 ep=10 tr_acc=0.973 val=26.59 test=26.61 acq=183.4s train=1.7s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=74
+round 2: labels=111 (0.30/img) new=37 ep=10 tr_acc=1.000 val=34.40 test=34.07 acq=184.8s train=2.0s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=111
+round 3: labels=148 (0.40/img) new=37 ep=10 tr_acc=0.993 val=40.34 test=36.51 acq=185.1s train=2.7s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=148
+round 4: labels=185 (0.50/img) new=37 ep=10 tr_acc=1.000 val=40.86 test=37.50 acq=185.1s train=3.0s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=185
+round 5: labels=222 (0.60/img) new=37 ep=10 tr_acc=1.000 val=38.80 test=37.68 acq=185.4s train=3.4s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=222
+round 6: labels=259 (0.71/img) new=37 ep=10 tr_acc=1.000 val=40.61 test=38.74 acq=185.4s train=3.9s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=259
+round 7: labels=296 (0.81/img) new=37 ep=10 tr_acc=1.000 val=42.09 test=39.41 acq=185.4s train=4.0s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=296
+round 8: labels=333 (0.91/img) new=37 ep=10 tr_acc=1.000 val=42.33 test=39.39 acq=185.4s train=4.3s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=333
+round 9: labels=370 (1.01/img) new=37 ep=10 tr_acc=1.000 val=44.39 test=41.13 acq=185.3s train=4.6s multi_tok=0.000
+FINAL edald_b1_s0_noes: val 44.39 test 41.13 wall 1871s

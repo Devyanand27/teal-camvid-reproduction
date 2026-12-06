@@ -1,0 +1,24 @@
+{"method": "edald", "budget": 10, "seed": 0, "data": "/root/data", "out": "results", "rounds": 10, "epochs": 10, "lr": 0.0001, "bs": 4, "k_local": 20, "keep_global": 0.5, "edald_local_cand": 10000, "edald_local_budget": 50, "mc_steps": 5, "mc_p": 0.2, "full_epochs": 50}
+N_train=367 N_val=101 N_test=233
+head params 1790091 resampling params 475136
+  eDALD stage1: |M|=18350 |C|=367 prev=0
+round 0: labels=367 (1.00/img) new=367 ep=7 tr_acc=0.951 val=33.48 test=36.41 acq=171.8s train=5.4s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=367
+round 1: labels=734 (2.00/img) new=367 ep=9 tr_acc=0.960 val=43.26 test=39.77 acq=183.5s train=5.4s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=734
+round 2: labels=1101 (3.00/img) new=367 ep=7 tr_acc=0.960 val=48.51 test=42.09 acq=184.9s train=4.5s multi_tok=0.001
+  eDALD stage1: |M|=18350 |C|=9175 prev=1101
+round 3: labels=1468 (4.00/img) new=367 ep=4 tr_acc=0.970 val=48.79 test=44.77 acq=184.2s train=2.8s multi_tok=0.002
+  eDALD stage1: |M|=18350 |C|=9175 prev=1468
+round 4: labels=1835 (5.00/img) new=367 ep=3 tr_acc=0.955 val=50.99 test=47.51 acq=184.4s train=2.2s multi_tok=0.002
+  eDALD stage1: |M|=18350 |C|=9175 prev=1835
+round 5: labels=2202 (6.00/img) new=367 ep=3 tr_acc=0.960 val=52.44 test=49.70 acq=185.1s train=2.2s multi_tok=0.003
+  eDALD stage1: |M|=18350 |C|=9175 prev=2202
+round 6: labels=2569 (7.00/img) new=367 ep=3 tr_acc=0.972 val=53.37 test=50.83 acq=184.5s train=2.2s multi_tok=0.006
+  eDALD stage1: |M|=18350 |C|=9175 prev=2569
+round 7: labels=2936 (8.00/img) new=367 ep=2 tr_acc=0.960 val=52.72 test=51.70 acq=184.7s train=1.5s multi_tok=0.007
+  eDALD stage1: |M|=18350 |C|=9175 prev=2936
+round 8: labels=3303 (9.00/img) new=367 ep=2 tr_acc=0.955 val=54.29 test=52.35 acq=185.0s train=1.5s multi_tok=0.007
+  eDALD stage1: |M|=18350 |C|=9175 prev=3303
+round 9: labels=3670 (10.00/img) new=367 ep=2 tr_acc=0.960 val=54.02 test=52.84 acq=172.4s train=1.5s multi_tok=0.009
+FINAL edald_b10_s0: val 54.02 test 52.84 wall 1850s

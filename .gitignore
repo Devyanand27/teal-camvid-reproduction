@@ -1,0 +1,9 @@
+# Large or regenerable artifacts: never commit
+data/
+SegNet-Tutorial/
+rerun/
+*.npy
+__pycache__/
+.venv/
+jobs.txt
+jobs2.txt

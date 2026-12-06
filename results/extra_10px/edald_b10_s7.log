@@ -1,0 +1,24 @@
+{"method": "edald", "budget": 10, "seed": 7, "data": "/root/data", "out": "results_extra", "rounds": 10, "epochs": 10, "lr": 0.0001, "bs": 4, "k_local": 20, "keep_global": 0.5, "edald_local_cand": 10000, "edald_local_budget": 50, "mc_steps": 5, "mc_p": 0.2, "full_epochs": 50, "no_early_stop": false, "tag": "", "save_queries": true}
+N_train=367 N_val=101 N_test=233
+head params 1790091 resampling params 475136
+  eDALD stage1: |M|=18350 |C|=367 prev=0
+round 0: labels=367 (1.00/img) new=367 ep=6 tr_acc=0.962 val=36.62 test=37.83 acq=427.4s train=5.6s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=367
+round 1: labels=734 (2.00/img) new=367 ep=7 tr_acc=0.955 val=38.99 test=40.72 acq=244.6s train=6.3s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=734
+round 2: labels=1101 (3.00/img) new=367 ep=6 tr_acc=0.965 val=44.84 test=42.53 acq=247.2s train=6.1s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=1101
+round 3: labels=1468 (4.00/img) new=367 ep=4 tr_acc=0.963 val=48.49 test=47.03 acq=246.7s train=4.1s multi_tok=0.002
+  eDALD stage1: |M|=18350 |C|=9175 prev=1468
+round 4: labels=1835 (5.00/img) new=367 ep=4 tr_acc=0.956 val=47.38 test=48.15 acq=246.4s train=3.9s multi_tok=0.004
+  eDALD stage1: |M|=18350 |C|=9175 prev=1835
+round 5: labels=2202 (6.00/img) new=367 ep=3 tr_acc=0.967 val=49.93 test=50.64 acq=246.5s train=3.0s multi_tok=0.004
+  eDALD stage1: |M|=18350 |C|=9175 prev=2202
+round 6: labels=2569 (7.00/img) new=367 ep=3 tr_acc=0.961 val=51.35 test=50.44 acq=246.4s train=3.0s multi_tok=0.005
+  eDALD stage1: |M|=18350 |C|=9175 prev=2569
+round 7: labels=2936 (8.00/img) new=367 ep=2 tr_acc=0.952 val=51.14 test=50.30 acq=246.4s train=2.0s multi_tok=0.006
+  eDALD stage1: |M|=18350 |C|=9175 prev=2936
+round 8: labels=3303 (9.00/img) new=367 ep=2 tr_acc=0.952 val=51.73 test=51.33 acq=246.4s train=1.9s multi_tok=0.009
+  eDALD stage1: |M|=18350 |C|=9175 prev=3303
+round 9: labels=3670 (10.00/img) new=367 ep=2 tr_acc=0.959 val=49.76 test=50.42 acq=246.3s train=1.8s multi_tok=0.010
+FINAL edald_b10_s7: val 49.76 test 50.42 wall 2682s

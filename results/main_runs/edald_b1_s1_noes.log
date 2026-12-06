@@ -1,0 +1,24 @@
+{"method": "edald", "budget": 1, "seed": 1, "data": "/root/data", "out": "results", "rounds": 10, "epochs": 10, "lr": 0.0001, "bs": 4, "k_local": 20, "keep_global": 0.5, "edald_local_cand": 10000, "edald_local_budget": 50, "mc_steps": 5, "mc_p": 0.2, "full_epochs": 50, "no_early_stop": true, "tag": "_noes"}
+N_train=367 N_val=101 N_test=233
+head params 1790091 resampling params 475136
+  eDALD stage1: |M|=18350 |C|=37 prev=0
+round 0: labels=37 (0.10/img) new=37 ep=10 tr_acc=0.919 val=18.67 test=19.02 acq=172.2s train=3.7s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=37
+round 1: labels=74 (0.20/img) new=37 ep=10 tr_acc=0.959 val=31.22 test=30.46 acq=183.4s train=1.7s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=74
+round 2: labels=111 (0.30/img) new=37 ep=10 tr_acc=0.991 val=31.30 test=32.19 acq=184.7s train=2.1s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=111
+round 3: labels=148 (0.40/img) new=37 ep=10 tr_acc=1.000 val=34.68 test=32.16 acq=185.1s train=2.7s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=148
+round 4: labels=185 (0.50/img) new=37 ep=10 tr_acc=1.000 val=34.93 test=35.71 acq=185.1s train=3.0s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=185
+round 5: labels=222 (0.60/img) new=37 ep=10 tr_acc=1.000 val=37.54 test=36.09 acq=185.1s train=3.3s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=222
+round 6: labels=259 (0.71/img) new=37 ep=10 tr_acc=1.000 val=38.24 test=37.31 acq=185.3s train=3.7s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=259
+round 7: labels=296 (0.81/img) new=37 ep=10 tr_acc=1.000 val=37.33 test=38.14 acq=185.4s train=4.0s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=296
+round 8: labels=333 (0.91/img) new=37 ep=10 tr_acc=1.000 val=38.80 test=36.68 acq=185.4s train=4.3s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=333
+round 9: labels=370 (1.01/img) new=37 ep=10 tr_acc=1.000 val=38.89 test=38.20 acq=185.7s train=4.5s multi_tok=0.000
+FINAL edald_b1_s1_noes: val 38.89 test 38.20 wall 1870s

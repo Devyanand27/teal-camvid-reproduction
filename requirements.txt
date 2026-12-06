@@ -1,0 +1,7 @@
+# PyTorch comes from the image docker.io/pytorch/pytorch:2.15.0-cuda13.2-cudnn9-devel (torch 2.15.0+cu132).
+# Versions below are those of the 2026-12-06 VM (results/extra_10px/pip_freeze.txt). Install the rest without replacing that torch, e.g.:
+#   pip list --format=freeze | grep -E "^(torch|torchvision)==" > constraints.txt && pip install -r requirements.txt -c constraints.txt
+timm==1.0.31
+numpy==2.5.4
+scipy==1.18.1
+Pillow==13.0.0

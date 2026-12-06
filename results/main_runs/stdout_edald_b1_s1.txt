@@ -1,0 +1,24 @@
+{"method": "edald", "budget": 1, "seed": 1, "data": "/root/data", "out": "results", "rounds": 10, "epochs": 10, "lr": 0.0001, "bs": 4, "k_local": 20, "keep_global": 0.5, "edald_local_cand": 10000, "edald_local_budget": 50, "mc_steps": 5, "mc_p": 0.2, "full_epochs": 50}
+N_train=367 N_val=101 N_test=233
+head params 1790091 resampling params 475136
+  eDALD stage1: |M|=18350 |C|=37 prev=0
+round 0: labels=37 (0.10/img) new=37 ep=10 tr_acc=0.919 val=18.54 test=18.97 acq=171.6s train=3.1s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=37
+round 1: labels=74 (0.20/img) new=37 ep=10 tr_acc=0.932 val=33.95 test=29.58 acq=183.0s train=1.7s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=74
+round 2: labels=111 (0.30/img) new=37 ep=7 tr_acc=0.955 val=32.57 test=31.19 acq=184.1s train=1.5s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=111
+round 3: labels=148 (0.40/img) new=37 ep=3 tr_acc=0.966 val=30.75 test=31.18 acq=184.3s train=0.8s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=148
+round 4: labels=185 (0.50/img) new=37 ep=3 tr_acc=0.957 val=32.10 test=30.95 acq=184.0s train=1.0s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=185
+round 5: labels=222 (0.60/img) new=37 ep=5 tr_acc=0.977 val=31.40 test=30.82 acq=183.9s train=1.8s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=222
+round 6: labels=259 (0.71/img) new=37 ep=3 tr_acc=0.965 val=32.27 test=34.92 acq=183.9s train=1.1s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=259
+round 7: labels=296 (0.81/img) new=37 ep=2 tr_acc=0.956 val=30.32 test=31.98 acq=184.0s train=0.8s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=296
+round 8: labels=333 (0.91/img) new=37 ep=3 tr_acc=0.979 val=33.92 test=35.22 acq=183.8s train=1.3s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=333
+round 9: labels=370 (1.01/img) new=37 ep=2 tr_acc=0.951 val=35.32 test=35.57 acq=183.7s train=1.0s multi_tok=0.000
+FINAL edald_b1_s1: val 35.32 test 35.57 wall 1841s

@@ -1,0 +1,42 @@
++ cd /root
++ pip list --format=freeze
++ grep -E '^(torch|torchvision)=='
++ pip install -q -c c.txt timm==1.0.31 scipy
++ grep -v -i notice
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+spin 0.18 requires click!=8.3.0,<8.4,>=8, but you have click 8.5.1 which is incompatible.
+
++ python -c 'import torch,timm;print('\''torch'\'',torch.__version__,'\''timm'\'',timm.__version__)'
+torch 2.15.0+cu132 timm 1.0.31
++ nvidia-smi --query-gpu=name,driver_version --format=csv
+name, driver_version
+NVIDIA L40S, 620.70.06
++ '[' -d SegNet-Tutorial ']'
++ git clone -q --depth 1 --filter=blob:none --sparse https://github.com/alexgkendall/SegNet-Tutorial
++ cd SegNet-Tutorial
++ git sparse-checkout set CamVid
++ git rev-parse HEAD
+bb68b64e72cb004b3ed927fee0f5624dd8097498
++ python code/prep_data.py SegNet-Tutorial/CamVid data
+train 367
+val 101
+test 233
++ python code/cache_feats.py data
+data cfg {'input_size': (3, 256, 256), 'interpolation': 'bicubic', 'mean': (0.485, 0.456, 0.406), 'std': (0.229, 0.224, 0.225), 'crop_pct': 1.0, 'crop_mode': 'center'}
+train (367, 6, 768, 16, 16) 1.8s
+val (101, 6, 768, 16, 16) 0.3s
+test (233, 6, 768, 16, 16) 0.8s
++ sha256sum data/test_lbl.npy data/train_lbl.npy data/val_lbl.npy data/test_img.npy data/train_img.npy data/val_img.npy data/test_feat.npy data/train_feat.npy data/val_feat.npy
++ for s in 6 7 8 9
++ echo 'edald 10 6'
++ for s in 6 7 8 9
++ echo 'edald 10 7'
++ for s in 6 7 8 9
++ echo 'edald 10 8'
++ for s in 6 7 8 9
++ echo 'edald 10 9'
++ echo 'edald 10 0 --tag _repro'
++ echo 'teal 10 0 --tag _repro'
++ cat results_extra/jobs.txt
++ xargs -P 6 -L 1 bash -c 'python code/al.py --method $0 --budget $1 --seed $2 $3 $4 --save_queries --out results_extra > results_extra/stdout_$0_b$1_s$2$4.txt 2>&1'
++ echo DONE

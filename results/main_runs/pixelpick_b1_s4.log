@@ -1,0 +1,14 @@
+{"method": "pixelpick", "budget": 1, "seed": 4, "data": "/root/data", "out": "results", "rounds": 10, "epochs": 10, "lr": 0.0001, "bs": 4, "k_local": 20, "keep_global": 0.5, "edald_local_cand": 10000, "edald_local_budget": 50, "mc_steps": 5, "mc_p": 0.2, "full_epochs": 50, "no_early_stop": false, "tag": ""}
+N_train=367 N_val=101 N_test=233
+head params 1790091 resampling params 475136
+round 0: labels=37 (0.10/img) new=37 ep=10 tr_acc=0.973 val=21.13 test=21.18 acq=0.0s train=2.7s multi_tok=0.000
+round 1: labels=74 (0.20/img) new=37 ep=8 tr_acc=0.986 val=24.69 test=25.74 acq=0.2s train=1.0s multi_tok=0.014
+round 2: labels=111 (0.30/img) new=37 ep=5 tr_acc=0.964 val=27.16 test=30.63 acq=0.1s train=0.8s multi_tok=0.018
+round 3: labels=148 (0.40/img) new=37 ep=5 tr_acc=0.973 val=35.72 test=36.04 acq=0.1s train=1.0s multi_tok=0.014
+round 4: labels=185 (0.50/img) new=37 ep=3 tr_acc=0.978 val=36.85 test=38.50 acq=0.1s train=0.8s multi_tok=0.028
+round 5: labels=222 (0.60/img) new=37 ep=3 tr_acc=0.959 val=36.21 test=38.26 acq=0.1s train=0.9s multi_tok=0.033
+round 6: labels=259 (0.71/img) new=37 ep=2 tr_acc=0.954 val=38.95 test=39.24 acq=0.1s train=0.7s multi_tok=0.040
+round 7: labels=296 (0.81/img) new=37 ep=3 tr_acc=0.966 val=39.56 test=37.86 acq=0.1s train=1.0s multi_tok=0.046
+round 8: labels=333 (0.91/img) new=37 ep=3 tr_acc=0.988 val=39.14 test=38.44 acq=0.1s train=1.1s multi_tok=0.044
+round 9: labels=370 (1.01/img) new=37 ep=2 tr_acc=0.962 val=40.91 test=39.95 acq=0.1s train=0.8s multi_tok=0.042
+FINAL pixelpick_b1_s4: val 40.91 test 39.95 wall 12s

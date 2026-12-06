@@ -1,0 +1,24 @@
+{"method": "edald", "budget": 1, "seed": 5, "data": "/root/data", "out": "results", "rounds": 10, "epochs": 10, "lr": 0.0001, "bs": 4, "k_local": 20, "keep_global": 0.5, "edald_local_cand": 10000, "edald_local_budget": 50, "mc_steps": 5, "mc_p": 0.2, "full_epochs": 50, "no_early_stop": false, "tag": ""}
+N_train=367 N_val=101 N_test=233
+head params 1790091 resampling params 475136
+  eDALD stage1: |M|=18350 |C|=37 prev=0
+round 0: labels=37 (0.10/img) new=37 ep=10 tr_acc=0.946 val=18.79 test=20.08 acq=170.6s train=2.2s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=37
+round 1: labels=74 (0.20/img) new=37 ep=10 tr_acc=0.959 val=26.10 test=27.79 acq=184.2s train=1.2s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=74
+round 2: labels=111 (0.30/img) new=37 ep=6 tr_acc=0.973 val=32.22 test=32.36 acq=185.2s train=1.1s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=111
+round 3: labels=148 (0.40/img) new=37 ep=5 tr_acc=0.959 val=36.12 test=34.91 acq=184.4s train=1.3s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=148
+round 4: labels=185 (0.50/img) new=37 ep=3 tr_acc=0.962 val=33.44 test=33.45 acq=183.7s train=0.9s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=185
+round 5: labels=222 (0.60/img) new=37 ep=3 tr_acc=0.973 val=35.34 test=34.41 acq=184.3s train=1.0s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=222
+round 6: labels=259 (0.71/img) new=37 ep=4 tr_acc=0.973 val=33.69 test=33.29 acq=184.3s train=1.5s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=259
+round 7: labels=296 (0.81/img) new=37 ep=3 tr_acc=0.983 val=36.92 test=37.06 acq=184.4s train=1.1s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=296
+round 8: labels=333 (0.91/img) new=37 ep=2 tr_acc=0.970 val=37.32 test=36.07 acq=184.4s train=0.8s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=333
+round 9: labels=370 (1.01/img) new=37 ep=2 tr_acc=0.973 val=35.43 test=36.91 acq=184.7s train=0.9s multi_tok=0.000
+FINAL edald_b1_s5: val 35.43 test 36.91 wall 1842s

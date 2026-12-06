@@ -1,0 +1,46 @@
+
+=== protocol: main (95% train-acc early stop, as in paper) ; budget 10 px/img ===
+  teal      seeds=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  pixelpick seeds=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  edald     seeds=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  --- val split (101 imgs) ---
+    teal      n=10  55.77 ± 1.52
+    pixelpick n=10  53.81 ± 1.67
+    edald     n=10  53.62 ± 1.82
+    TEAL - pixelpick = +1.96  Welch 95% CI [+0.46, +3.47]  p=0.013  <- best baseline
+    TEAL - edald     = +2.15  Welch 95% CI [+0.57, +3.73]  p=0.011
+    TEAL - best baseline (pixelpick) = +1.96; bootstrap 95% CI (best re-chosen) [+0.59, +2.99]
+    CI includes 0: False;  within-1-mIoU criterion (best-baseline mean within 1 of TEAL or above): False;  CI excludes the 1-mIoU line from above (TEAL lead >1 established): False;  CI entirely <1: False
+    subsample n=6/method (5000 draws): TEAL-best median +1.76, P(diff<1)=0.08, P(diff<0)=0.00
+  --- test split (233 imgs) ---
+    teal      n=10  51.92 ± 1.22
+    pixelpick n=10  51.10 ± 0.89
+    edald     n=10  51.17 ± 0.97
+    TEAL - pixelpick = +0.81  Welch 95% CI [-0.20, +1.82]  p=0.107
+    TEAL - edald     = +0.75  Welch 95% CI [-0.28, +1.79]  p=0.144  <- best baseline
+    TEAL - best baseline (edald) = +0.75; bootstrap 95% CI (best re-chosen) [-0.24, +1.44]
+    CI includes 0: True;  within-1-mIoU criterion (best-baseline mean within 1 of TEAL or above): True;  CI excludes the 1-mIoU line from above (TEAL lead >1 established): False;  CI entirely <1: False
+    subsample n=6/method (5000 draws): TEAL-best median +0.63, P(diff<1)=0.82, P(diff<0)=0.04
+
+=== protocol: noes (fixed 10 epochs, sensitivity) ; budget 10 px/img ===
+  teal      seeds=[0, 1, 2, 3, 4]
+  pixelpick seeds=[0, 1, 2, 3, 4]
+  edald     seeds=[0, 1, 2]
+  --- val split (101 imgs) ---
+    teal      n= 5  54.62 ± 0.78
+    pixelpick n= 5  54.21 ± 2.18
+    edald     n= 3  53.72 ± 2.09
+    TEAL - pixelpick = +0.41  Welch 95% CI [-2.26, +3.07]  p=0.711  <- best baseline
+    TEAL - edald     = +0.90  Welch 95% CI [-3.81, +5.61]  p=0.537
+    TEAL - best baseline (pixelpick) = +0.41; bootstrap 95% CI (best re-chosen) [-1.59, +1.71]
+    CI includes 0: True;  within-1-mIoU criterion (best-baseline mean within 1 of TEAL or above): True;  CI excludes the 1-mIoU line from above (TEAL lead >1 established): False;  CI entirely <1: False
+    subsample n=6/method (5000 draws): TEAL-best median +0.41, P(diff<1)=1.00, P(diff<0)=0.00
+  --- test split (233 imgs) ---
+    teal      n= 5  51.19 ± 1.01
+    pixelpick n= 5  51.35 ± 0.87
+    edald     n= 3  50.59 ± 0.77
+    TEAL - pixelpick = -0.17  Welch 95% CI [-1.55, +1.22]  p=0.789  <- best baseline
+    TEAL - edald     = +0.60  Welch 95% CI [-0.99, +2.19]  p=0.381
+    TEAL - best baseline (pixelpick) = -0.17; bootstrap 95% CI (best re-chosen) [-1.20, +0.81]
+    CI includes 0: True;  within-1-mIoU criterion (best-baseline mean within 1 of TEAL or above): True;  CI excludes the 1-mIoU line from above (TEAL lead >1 established): False;  CI entirely <1: True
+    subsample n=6/method (5000 draws): TEAL-best median -0.17, P(diff<1)=1.00, P(diff<0)=1.00

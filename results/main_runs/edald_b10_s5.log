@@ -1,0 +1,24 @@
+{"method": "edald", "budget": 10, "seed": 5, "data": "/root/data", "out": "results", "rounds": 10, "epochs": 10, "lr": 0.0001, "bs": 4, "k_local": 20, "keep_global": 0.5, "edald_local_cand": 10000, "edald_local_budget": 50, "mc_steps": 5, "mc_p": 0.2, "full_epochs": 50, "no_early_stop": false, "tag": ""}
+N_train=367 N_val=101 N_test=233
+head params 1790091 resampling params 475136
+  eDALD stage1: |M|=18350 |C|=367 prev=0
+round 0: labels=367 (1.00/img) new=367 ep=7 tr_acc=0.959 val=34.16 test=35.17 acq=171.9s train=4.3s multi_tok=0.000
+  eDALD stage1: |M|=18350 |C|=9175 prev=367
+round 1: labels=734 (2.00/img) new=367 ep=7 tr_acc=0.971 val=42.60 test=39.40 acq=184.9s train=3.8s multi_tok=0.001
+  eDALD stage1: |M|=18350 |C|=9175 prev=734
+round 2: labels=1101 (3.00/img) new=367 ep=5 tr_acc=0.976 val=39.29 test=38.80 acq=185.2s train=3.2s multi_tok=0.002
+  eDALD stage1: |M|=18350 |C|=9175 prev=1101
+round 3: labels=1468 (4.00/img) new=367 ep=3 tr_acc=0.951 val=44.38 test=43.79 acq=184.9s train=2.0s multi_tok=0.003
+  eDALD stage1: |M|=18350 |C|=9175 prev=1468
+round 4: labels=1835 (5.00/img) new=367 ep=4 tr_acc=0.963 val=47.64 test=45.66 acq=184.9s train=2.7s multi_tok=0.004
+  eDALD stage1: |M|=18350 |C|=9175 prev=1835
+round 5: labels=2202 (6.00/img) new=367 ep=3 tr_acc=0.961 val=51.15 test=48.74 acq=184.8s train=2.1s multi_tok=0.005
+  eDALD stage1: |M|=18350 |C|=9175 prev=2202
+round 6: labels=2569 (7.00/img) new=367 ep=3 tr_acc=0.964 val=52.10 test=50.34 acq=185.0s train=2.1s multi_tok=0.007
+  eDALD stage1: |M|=18350 |C|=9175 prev=2569
+round 7: labels=2936 (8.00/img) new=367 ep=2 tr_acc=0.955 val=53.84 test=50.83 acq=184.5s train=1.5s multi_tok=0.007
+  eDALD stage1: |M|=18350 |C|=9175 prev=2936
+round 8: labels=3303 (9.00/img) new=367 ep=2 tr_acc=0.960 val=55.75 test=51.02 acq=184.5s train=1.4s multi_tok=0.009
+  eDALD stage1: |M|=18350 |C|=9175 prev=3303
+round 9: labels=3670 (10.00/img) new=367 ep=2 tr_acc=0.965 val=55.20 test=51.66 acq=136.2s train=1.0s multi_tok=0.009
+FINAL edald_b10_s5: val 55.20 test 51.66 wall 1811s

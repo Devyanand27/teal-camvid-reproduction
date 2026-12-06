@@ -1,0 +1,24 @@
+{"method": "edald", "budget": 10, "seed": 1, "data": "/root/data", "out": "results", "rounds": 10, "epochs": 10, "lr": 0.0001, "bs": 4, "k_local": 20, "keep_global": 0.5, "edald_local_cand": 10000, "edald_local_budget": 50, "mc_steps": 5, "mc_p": 0.2, "full_epochs": 50}
+N_train=367 N_val=101 N_test=233
+head params 1790091 resampling params 475136
+  eDALD stage1: |M|=18350 |C|=367 prev=0
+round 0: labels=367 (1.00/img) new=367 ep=6 tr_acc=0.954 val=41.75 test=38.55 acq=171.2s train=4.4s multi_tok=0.003
+  eDALD stage1: |M|=18350 |C|=9175 prev=367
+round 1: labels=734 (2.00/img) new=367 ep=8 tr_acc=0.966 val=42.98 test=40.08 acq=183.3s train=5.1s multi_tok=0.003
+  eDALD stage1: |M|=18350 |C|=9175 prev=734
+round 2: labels=1101 (3.00/img) new=367 ep=6 tr_acc=0.951 val=45.18 test=40.75 acq=184.5s train=4.1s multi_tok=0.002
+  eDALD stage1: |M|=18350 |C|=9175 prev=1101
+round 3: labels=1468 (4.00/img) new=367 ep=5 tr_acc=0.952 val=48.12 test=43.43 acq=184.4s train=3.7s multi_tok=0.001
+  eDALD stage1: |M|=18350 |C|=9175 prev=1468
+round 4: labels=1835 (5.00/img) new=367 ep=3 tr_acc=0.954 val=50.78 test=47.15 acq=184.6s train=2.3s multi_tok=0.003
+  eDALD stage1: |M|=18350 |C|=9175 prev=1835
+round 5: labels=2202 (6.00/img) new=367 ep=3 tr_acc=0.961 val=50.73 test=47.61 acq=184.3s train=2.3s multi_tok=0.004
+  eDALD stage1: |M|=18350 |C|=9175 prev=2202
+round 6: labels=2569 (7.00/img) new=367 ep=2 tr_acc=0.958 val=50.40 test=46.72 acq=184.9s train=1.6s multi_tok=0.004
+  eDALD stage1: |M|=18350 |C|=9175 prev=2569
+round 7: labels=2936 (8.00/img) new=367 ep=3 tr_acc=0.968 val=51.08 test=48.34 acq=184.8s train=2.3s multi_tok=0.005
+  eDALD stage1: |M|=18350 |C|=9175 prev=2936
+round 8: labels=3303 (9.00/img) new=367 ep=2 tr_acc=0.963 val=52.45 test=49.63 acq=184.4s train=1.6s multi_tok=0.007
+  eDALD stage1: |M|=18350 |C|=9175 prev=3303
+round 9: labels=3670 (10.00/img) new=367 ep=2 tr_acc=0.959 val=52.91 test=49.46 acq=182.7s train=1.5s multi_tok=0.009
+FINAL edald_b10_s1: val 52.91 test 49.46 wall 1858s
